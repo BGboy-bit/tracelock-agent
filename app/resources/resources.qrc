@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="resources/default_rules.json">default_rules.json</file>
+    </qresource>
+</RCC>

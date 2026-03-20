@@ -1,0 +1,65 @@
+QWidget#CentralWidget {
+    background-color: #F5F7FA;
+}
+
+QGroupBox#CardGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 12px;
+    margin-top: 16px;
+    color: #102A43;
+    font-weight: 600;
+}
+
+QGroupBox#CardGroupBox::title {
+    subcontrol-origin: margin;
+    left: 16px;
+    padding: 0 6px 0 6px;
+}
+
+QLineEdit,
+QListWidget,
+QTableWidget,
+QPlainTextEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #BCCCDC;
+    border-radius: 8px;
+    padding: 6px;
+    color: #243B53;
+}
+
+QPushButton {
+    background-color: #334E68;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    min-height: 18px;
+}
+
+QPushButton:hover {
+    background-color: #243B53;
+}
+
+QPushButton:pressed {
+    background-color: #102A43;
+}
+
+QHeaderView::section {
+    background-color: #F0F4F8;
+    color: #486581;
+    border: none;
+    border-bottom: 1px solid #D9E2EC;
+    padding: 8px;
+}
+
+QListWidget::item:selected,
+QTableWidget::item:selected {
+    background-color: #D9EAF7;
+    color: #102A43;
+}
+
+QStatusBar {
+    background-color: #FFFFFF;
+    color: #486581;
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "identity_card_cn",
+    "name": "Chinese ID Card",
+    "pattern": "\\b\\d{17}[\\dXx]\\b",
+    "severity": "High",
+    "category": "Personal Data",
+    "description": "Detects likely Chinese national identity numbers.",
+    "enabled": true
+  },
+  {
+    "id": "mobile_cn",
+    "name": "China Mobile Number",
+    "pattern": "\\b1[3-9]\\d{9}\\b",
+    "severity": "Medium",
+    "category": "Personal Data",
+    "description": "Detects likely Chinese mainland mobile phone numbers.",
+    "enabled": true
+  },
+  {
+    "id": "bank_card_like",
+    "name": "Bank Card Sequence",
+    "pattern": "\\b(?:\\d[ -]?){16,19}\\b",
+    "severity": "High",
+    "category": "Financial Data",
+    "description": "Detects bank-card-like long numeric sequences.",
+    "enabled": true
+  },
+  {
+    "id": "email_address",
+    "name": "Email Address",
+    "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+    "severity": "Low",
+    "category": "Contact Data",
+    "description": "Detects email addresses for content audit.",
+    "enabled": true
+  },
+  {
+    "id": "credential_keywords",
+    "name": "Credential Pattern",
+    "pattern": "(?i)(password|passwd|secret|token|access[_-]?key)\\s*[:=]\\s*['\\\"]?[^\\s'\\\";,]+",
+    "severity": "High",
+    "category": "Credential",
+    "description": "Detects common credential assignment patterns.",
+    "enabled": true
+  },
+  {
+    "id": "confidential_keywords",
+    "name": "Confidential Keywords",
+    "pattern": "(?i)(机密|秘密|内部资料|confidential|internal use only)",
+    "severity": "Medium",
+    "category": "Document Label",
+    "description": "Detects obvious confidentiality labels and keywords.",
+    "enabled": true
+  }
+]

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>config/DefaultRules.json</file>
+        <file>styles/MainWindow.qss</file>
+    </qresource>
+</RCC>
